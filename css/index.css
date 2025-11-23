@@ -1,0 +1,109 @@
+body{
+    background-color: #0D0D0D;
+}
+nav{
+    position: fixed;
+    height: 100vh;
+    z-index: 99999;
+}
+.navItems{
+    width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 0%;
+    transition: all 0.5s ease;
+}
+.navItems ul li{
+    cursor: pointer;
+}
+nav img{
+    width: 50px;
+    position: relative;
+}
+.innerImage{
+    position: absolute;
+    inset: 0;
+    background-color:#f9f6f6ca ;
+    top: 100%;
+    transition: all 0.5s;
+    opacity: 0;
+}
+#buttonMenu{
+    cursor: pointer;
+}
+.outerImage:hover .innerImage{
+    top: 0%;
+    opacity: 1;
+}
+.nav-body{
+    background-color: #0D0D0D;
+    height: 100vh;
+    width: 262px;
+    transition: all 0.5s ease;
+}
+.nav-body ul li{
+cursor: pointer;
+}
+#ulList {
+  transform: translateY(100px);   
+  opacity: 0;                     
+  transition: all 0.6s ease;      
+}
+#ulList.showList {
+  transform: translateY(0);       
+  opacity: 1;
+}
+#loading{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    position: fixed;
+    z-index: 999999;
+    top: 0;
+    left: 0;
+}
+.loader {
+  width: 55px;
+  height: 55px;
+  border: 5px dotted #FFF;
+  border-radius: 50%;
+  position: relative;
+  box-sizing: border-box;
+  animation: rotation 2s linear infinite;
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+} 
+.mealsDetails{
+    background-color: #0D0D0D;
+}
+.meals ,.areas ,.categories,.ingredients{
+    cursor: pointer;
+}
+.search input::placeholder{
+color: #6C757D;
+}
+.contact{
+    height: 100vh;
+    width: 100%;
+}
+.backgroundInput{
+    background-color: #F8D7DA;
+    color: rgb(132, 32, 41);
+}
+#btnn{
+transition: all 0.5s;
+color: red;
+}
+.shadoww{
+box-shadow: 0 0 0 0.25rem #742129;
+}
+#btnn:hover{
+background-color: #DC3545;
+color: white;
+}

@@ -1,0 +1,322 @@
+@media all and (width < 640px) {
+    .xs-width-10 {
+        width: 10%;
+    }
+
+    .xs-width-20 {
+        width: 20%;
+    }
+
+    .xs-width-25 {
+        width: 25%;
+    }
+
+    .xs-width-33 {
+        width: 33.3333%;
+    }
+
+    .xs-width-40 {
+        width: 40%;
+    }
+
+    .xs-width-50 {
+        width: 50%;
+    }
+
+    .xs-width-60 {
+        width: 60%;
+    }
+
+    .xs-width-70 {
+        width: 70%;
+    }
+
+    .xs-width-80 {
+        width: 80%;
+    }
+
+    .xs-width-90 {
+        width: 90%;
+    }
+
+    .xs-width-100 {
+        width: 100%;
+    }
+.navItems2{
+     width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 40%;
+    transition: all 0.5s ease;
+}
+
+}
+
+/* sm */
+@media all and (640px <=  width < 768px) {
+    .sm-width-10 {
+        width: 10%;
+    }
+
+    .sm-width-20 {
+        width: 20%;
+    }
+
+    .sm-width-25 {
+        width: 25%;
+    }
+
+    .sm-width-33 {
+        width: 33.3333%;
+    }
+
+    .sm-width-40 {
+        width: 40%;
+    }
+
+    .sm-width-50 {
+        width: 50%;
+    }
+
+    .sm-width-60 {
+        width: 60%;
+    }
+
+    .sm-width-70 {
+        width: 70%;
+    }
+
+    .sm-width-80 {
+        width: 80%;
+    }
+
+    .sm-width-90 {
+        width: 90%;
+    }
+
+    .sm-width-100 {
+        width: 100%;
+    }
+    .navItems2{
+     width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 35%;
+    transition: all 0.5s ease;
+}
+}
+
+/* md */
+@media all and (768px <= width < 1024px) {
+    .md-width-10 {
+        width: 10%;
+    }
+
+    .md-width-20 {
+        width: 20%;
+    }
+    .md-width-25 {
+        width: 25%;
+    }
+
+    .md-width-33 {
+        width: 33.3333%;
+    }
+
+    .md-width-40 {
+        width: 40%;
+    }
+
+    .md-width-50 {
+        width: 50%;
+    }
+
+    .md-width-60 {
+        width: 60%;
+    }
+
+    .md-width-70 {
+        width: 70%;
+    }
+
+    .md-width-80 {
+        width: 80%;
+    }
+
+    .md-width-90 {
+        width: 90%;
+    }
+
+    .md-width-100 {
+        width: 100%;
+    }
+    .navItems2{
+     width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 22%;
+    transition: all 0.5s ease;
+}
+}
+/* lg */
+@media all and (1024px <= width < 1280px) {
+    .lg-width-10 {
+        width: 10%;
+    }
+
+    .lg-width-20 {
+        width: 20%;
+    }
+
+    .lg-width-25 {
+        width: 25%;
+    }
+
+    .lg-width-33 {
+        width: 33.3333%;
+    }
+
+    .lg-width-40 {
+        width: 40%;
+    }
+
+    .lg-width-50 {
+        width: 50%;
+    }
+
+    .lg-width-60 {
+        width: 60%;
+    }
+
+    .lg-width-70 {
+        width: 70%;
+    }
+
+    .lg-width-80 {
+        width: 80%;
+    }
+
+    .lg-width-90 {
+        width: 90%;
+    }
+
+    .lg-width-100 {
+        width: 100%;
+    }
+       .navItems2{
+     width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 17%;
+    transition: all 0.5s ease;
+}
+}
+
+/* xl */
+@media all and (1280px <= width < 1536px) {
+    .xl-width-10 {
+        width: 10%;
+    }
+
+    .xl-width-20 {
+        width: 20%;
+    }
+
+    .xl-width-25 {
+        width: 25%;
+    }
+
+    .xl-width-33 {
+        width: 33.33333%;
+    }
+
+    .xl-width-40 {
+        width: 40%;
+    }
+
+    .xl-width-50 {
+        width: 50%;
+    }
+
+    .xl-width-60 {
+        width: 60%;
+    }
+
+    .xl-width-70 {
+        width: 70%;
+    }
+
+    .xl-width-80 {
+        width: 80%;
+    }
+
+    .xl-width-90 {
+        width: 90%;
+    }
+
+    .xl-width-100 {
+        width: 100%;
+    }
+   .navItems2{
+     width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 17%;
+    transition: all 0.5s ease;
+}
+}
+/* 2xl */
+@media all and (1536px <= width) {
+    .xxl-width-10 {
+        width: 10%;
+    }
+
+    .xxl-width-20 {
+        width: 20%;
+
+    }
+
+    .xxl-width-25 {
+        width: 25%;
+    }
+
+    .xxl-width-33 {
+        width: 33.33333%;
+    }
+
+    .xxl-width-40 {
+        width: 40%;
+    }
+
+    .xxl-width-50 {
+        width: 50%;
+    }
+
+    .xxl-width-60 {
+        width: 60%;
+    }
+
+    .xxl-width-70 {
+        width: 70%;
+    }
+
+    .xxl-width-80 {
+        width: 80%;
+    }
+
+    .xxl-width-90 {
+        width: 90%;
+    }
+
+    .xxl-width-100 {
+        width: 100%;
+    }
+
+   .navItems2{
+     width: 70px;
+    height: 100vh;
+    position: fixed;
+    left: 17%;
+    transition: all 0.5s ease;
+}
+}

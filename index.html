@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="./css/media.css">
+  </head>
+  <body>
+    <!-- nav -->
+    <nav class="top-0 bottom-0 start-0" id="navPart">
+      <div
+        class="nav-body opacity-0 d-flex flex-column justify-content-between ps-3 py-4"
+        id="nav-body"
+      >
+        <ul
+          class="list-unstyled d-flex gap-3 flex-column text-white"
+          id="ulList"
+        >
+          <li id="search">Search</li>
+          <li id="categories">Categories</li>
+          <li id="area">Area</li>
+          <li id="ingrdients">Ingredients</li>
+          <li id="contact">Contact Us</li>
+        </ul>
+        <div>
+          <ul class="list-unstyled d-flex gap-2">
+            <li>
+              <i class="fa-brands fa-facebook" style="color: #ffffff"></i>
+            </li>
+            <li><i class="fa-brands fa-twitter" style="color: #ffffff"></i></li>
+            <li><i class="fa-solid fa-globe" style="color: #ffffff"></i></li>
+          </ul>
+          <p class="text-white">
+            Copyright Â© 2019 All Rights <br />
+            Reserved.
+          </p>
+        </div>
+      </div>
+      <div
+        class="bg-white navItems top-0 bottom-0 d-flex flex-column justify-content-between align-content-center py-4"
+        id="navItems"
+      >
+        <div class="mx-auto"><img src="./images/logo.png" alt="logo" /></div>
+        <div class="mx-auto" id="buttonMenu">
+          <i
+            class="fa-solid open-close-icon fa-2x fa-align-justify d-block"
+            id="open"
+          ></i>
+          <i class="fa-solid fa-xmark fa-2xl d-none" id="close"></i>
+        </div>
+
+        <ul class="list-unstyled mx-auto">
+          <li><i class="fa-solid fa-globe"></i></li>
+          <li><i class="fa-solid fa-share-nodes"></i></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- loading page -->
+    <div class="d-none justify-content-center align-items-center" id="loading">
+      <span class="loader fs-2"></span>
+    </div>
+    <!-- details meal part-->
+    <div class="container pt-2 d-none" id="containerDetails">
+      <div class="card mt-2 mealsDetails border-0">
+        <div class="row g-3 text-white " id="rowDetails"></div>
+      </div>
+    </div>
+    <!-- search part -->
+    <div class="container" >
+      <div
+        id="inputsearch"
+        class="d-none search flex-column flex-md-row mt-5 gap-4 text-white"
+      >
+        <input
+        autocomplete="off"
+          id="inputByName"
+          type="text"
+          class="form-control text-white bg-black"
+          id="exampleFormControlInput1"
+          placeholder="Search By Name"
+        />
+        <input
+        autocomplete="off"
+          id="inputByChar"
+          type="text"
+          maxlength="1"
+          class="form-control text-white bg-black"
+          id="exampleFormControlInput1"
+          placeholder="Search By First Letter"
+        />
+      </div>
+    </div>
+    <!-- meals page -->
+    <div class="container py-5">
+      <div class="row d-flex" id="rowData"></div>
+    </div>
+    <!-- contact -->
+    <div class="container w-75" >
+      <div class="d-none flex-column contact justify-content-center"id="contactSection" >
+        <div class="row g-3">
+          <div class="col-md-6">
+            <input
+              name="name"
+              id="inputName"
+              type="text"
+              class="form-control"
+              id="exampleFormControlInput1"
+              placeholder="Enter Your Name"
+            />
+            <div
+              class="text-center backgroundInput mt-2 p-3 rounded-2 d-none"
+              id="name"
+            >
+              Special characters and numbers not allowed
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              name="email"
+              id="inputEmail"
+              type="email"
+              class="form-control"
+              id="exampleFormControlInput1"
+              placeholder="Enter Your Email"
+            />
+            <div
+              class="text-center backgroundInput mt-2 p-3 rounded-2 d-none"
+              id="email"
+            >
+              Email not valid *exemple@yyy.zzz
+            </div>
+          </div>
+        </div>
+        <div class="row g-3 mt-0 mb-2">
+          <div class="col-md-6">
+            <input
+              name="phone"
+              id="inputPhone"
+              type="tel"
+              class="form-control"
+              id="exampleFormControlInput1"
+              placeholder="Enter Your Phone"
+            />
+            <div
+              class="text-center backgroundInput mt-2 p-3 rounded-2 d-none"
+              id="phone"
+            >
+              Enter valid Phone Number
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              name="age"
+              id="inputAge"
+              type="number"
+              class="form-control"
+              id="exampleFormControlInput1"
+              placeholder="Enter Your Age"
+            />
+            <div
+              class="text-center backgroundInput mt-2 p-3 rounded-2 d-none"
+              id="age"
+            >
+              Enter valid age
+            </div>
+          </div>
+        </div>
+        <div class="row g-3 ">
+          <div class="col-md-6">
+            <input
+              name="password"
+              id="inputPass"
+              type="password"
+              class="form-control"
+              id="exampleFormControlInput1"
+              placeholder="Enter Your Password"
+            />
+            <div
+              class="text-center backgroundInput mt-2 p-3 rounded-2 d-none"
+              id="pass"
+            >
+              Enter valid password *Minimum eight characters, at least one
+              letter and one number:*
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              name="repassword"
+              id="inputRepass"
+              type="password"
+              class="form-control"
+              id="exampleFormControlInput1"
+              placeholder="Repassword"
+            />
+            <div
+              class="text-center backgroundInput mt-2 p-3 rounded-2 d-none"
+              id="repass"
+            >
+              Enter valid repassword
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center mt-2">
+          <button disabled id="btnn" class="btn border-1 border border-danger ">
+            Sumbit
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
